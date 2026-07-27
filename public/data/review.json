@@ -1,0 +1,1363 @@
+[
+  {
+    "file": "0-02-06-1d7b6903a765da6d5181582832fef72da31d8d5fce6171342445d8ad6bde341a_528ea283bfe684bd.jpg",
+    "hash": "38f68fb611c4db01d00696dcc07b0ff0b496f85d12669f1ce1286b720eb7e0d8",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "0-02-06-1ed3cc1fe0f1df7884b5a32d3cf1ac22ad1745f7a210975d51af0f826a076320_b4e2c140bc01c3ae.jpg",
+    "hash": "7978c8c059d868ab4179e2f4035f0d7066d1b58eca0f59839760ed3aeea7e622",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "0-02-06-31fc8a50d5af53e4dc7f814adb377b3cc1bffae3533b8a1bb690514d10df091c_c0a5f9dced10a38f.jpg",
+    "hash": "efd3525886f403fd5c9c41a006775678aee60d515f7482e38d14675dcb07247e",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "0-02-06-39730f1ea43572e6498c74c52586b40f364d9ff67264db55c0c6b9c1361bf872_91df14c14d30b407.jpg",
+    "hash": "5f1e6bce68a8ff1c7c912470fff3045d3a613fc57a7eb37f76d0a11959d992cd",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "0-02-06-4a2949f5802b9ed4fc657015897c3f6e9f92456a8e3b629a3036287d7fec9afc_6a71c576e9bfcdd7.jpg",
+    "hash": "60b1a3a21b1c4b0538737c5216b21b49140a69ee04931f07d70e2b9e6eb05841",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "0-02-06-539efe848d6b5ceb6563eac89574bc40719d7267b7ea78a9c53d154ed3ed4429_5cfc01b27693ae03.jpg",
+    "hash": "64e2039a5c5a754fde4a351568a1cf317bbb93e2186b1758db56cc6139ace857",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "0-02-06-6426a4d059d51424c5dd70e5a8642f1e2a792803b5dbafaf145066ea0dbaf470_ca260759d6d3acd9.jpg",
+    "hash": "0dcca40be6120721d283b0c375e1e41d6ea38ea264d9e0f472639ae8133ad4fa",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "0-02-06-7f7d389b3e61ecff87ec09aa063dfd15f9827763c1d2d54667e0392194b1e5d0_dfa7f8884728592e.jpg",
+    "hash": "dbc0cebd9705c1e4a90aa0b28435f8b5715e77f7fe51c95a53557618029886f5",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "0-02-06-a0fa24d181a341f10fe56aa2b59843434b3dacea95507ea584351fa2ae7ecc48_87846cccce46e516.jpg",
+    "hash": "9a2b681cbdc1be3d1750eaaec6409ae7c752632d6d9e9f548da63f8450432347",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "0-02-06-ff98b395e946372ac0d3aca2a86f88c9da6c9403bc92d346216d38e3b72f2c4a_232b0b4fd03715e9.jpg",
+    "hash": "4d5d4d0e89164b8b3e74ddff27a49e6081dcd4ca9cf4cc039b26fa3daa7ae26b",
+    "confidence": 0.05,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "0_02_06_ff98b395e946372ac0d3aca2a86f88c9da6c9403bc92d346216d38e3b72f2c4a_232b0b4fd03715e9",
+      "name": "0 02 06 Ff98b395e946372ac0d3aca2a86f88c9da6c9403bc92d346216d38e3b72f2c4a 232b0b4fd03715e9",
+      "brand": "Unknown",
+      "category": "Other",
+      "filename": "0_02_06_ff98b395e946372ac0d3aca2a86f88c9da6c9403bc92d346216d38e3b72f2c4a_232b0b4fd03715e9.jpg",
+      "variants": []
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "benice.jpg",
+    "hash": "15d95dcd33b411066f3a626ecc29b30572eb53c59258685130339551c2b28cfd",
+    "confidence": 0.4,
+    "confidencePercent": 40,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "benice",
+      "name": "Benice",
+      "brand": "Benice",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "benice.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "clear.jpg",
+    "hash": "cf9744dcd452dccd9623e97f1de61eb79759a41daa0829433c12b2892e5a2d57",
+    "confidence": 0.46,
+    "confidencePercent": 46,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "clear",
+      "name": "Clear",
+      "brand": "Clear",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "color": "Clear",
+      "variant": "Clear",
+      "filename": "clear.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "dettol.jpg",
+    "hash": "f530c0f5f8a00e13bb4c6de852cd015a592c2b18b7e9f2d19da415c4585ab7cf",
+    "confidence": 0.4,
+    "confidencePercent": 40,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "dettol",
+      "name": "Dettol",
+      "brand": "Dettol",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "dettol.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "deya.jpg",
+    "hash": "df80383a2ce5552e41ed0024a1bd58bc498b1eaf762a67ffc6a81c185d97dd8e",
+    "confidence": 0.4,
+    "confidencePercent": 40,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "deya",
+      "name": "Deya",
+      "brand": "Deya",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "deya.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "nescafe.jpg",
+    "hash": "aa94ae30d4a3200249bab8ae1682fae6e8df4a6607566c4c4b72a0f0bb4dc5ae",
+    "confidence": 0.64,
+    "confidencePercent": 64,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short"
+    ],
+    "suggestedProduct": {
+      "id": "nescafe_coffee",
+      "name": "Nescafe Coffee",
+      "brand": "Nescafe",
+      "productType": "Coffee",
+      "detectedCategory": "Coffee",
+      "category": "Food",
+      "filename": "nescafe_coffee.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "nivea.jpg",
+    "hash": "7cfced5b49ab95b8ced79dfdc99b22d36457d6fc184cec55c9435824e471fa7d",
+    "confidence": 0.4,
+    "confidencePercent": 40,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "nivea",
+      "name": "Nivea",
+      "brand": "Nivea",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "nivea.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "ordinaryserums.jpg",
+    "hash": "17638db156edd54780b6b9f7c2724d6aa2e3a9ac0a66fd4796f655bbae13a8ea",
+    "confidence": 0.44,
+    "confidencePercent": 44,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "ordinaryserums",
+      "name": "Ordinaryserums",
+      "brand": "Unknown",
+      "productType": "Serum",
+      "detectedCategory": "Serum",
+      "category": "Cosmetic",
+      "filename": "ordinaryserums.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "pantene.jpg",
+    "hash": "a612d455514a065b7ea2ceb2b408bd2ed10b5c2241adc87d25a95908dd96c794",
+    "confidence": 0.4,
+    "confidencePercent": 40,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "pantene",
+      "name": "Pantene",
+      "brand": "Pantene",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "pantene.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-05-32.jpg",
+    "hash": "dd4b2f82faa593d0360946b75fbb22f90878c4428c1eea07f38a0a098e212106",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-05-37.jpg",
+    "hash": "0a5c2c060fa5762161ee06df2243429957ff02fc027e82ceb26a646460fd4224",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-05-39.jpg",
+    "hash": "ec03e0ab7012f1a06e875496748bf52d1c112ab88bd8c94060ac9a44b1b06111",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-05-42.jpg",
+    "hash": "c4fc022e623dcf5f1e820999017083c42365e1767660e9a338463fc078630732",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-05-43.jpg",
+    "hash": "c797451fb41cfe028836d58ea5b2193aecbd6c00332ab4f9adaed1a2d2b6c09e",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-05-44.jpg",
+    "hash": "a58e0ce07a63d82c756dd4b5bd5ed2071952dd85a9cfc8e10b4d86c2819a77d0",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-05-45.jpg",
+    "hash": "ca2c5ade893fe937bacc8fe921c80a6d2d1cd692d657462b12a0e803887ee69a",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-05-47.jpg",
+    "hash": "da24e0e29b348c57ae8b65cc6b8ef5665cd062fc1ba1975b746544a8e2167f10",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-31.jpg",
+    "hash": "99eba9786b56100857903e7b03e0b349b6e8be7fecfcc64d71e3d26813ea6b1b",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-33.jpg",
+    "hash": "f64b407ba1efd38d1800102e32d8d5249f723eae85f79e5e0f5bd472370cfeb3",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-34.jpg",
+    "hash": "7d2c7fb64da1fb6d47143c697c1157ac008afc0a2f7f4f96bbce3ab5193e7b2c",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-36.jpg",
+    "hash": "5336db777baadb5957ac78a817a8132589ff25cf8af84980863de81d98ee32e9",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-38.jpg",
+    "hash": "d34bae5b8838980a87421bbddd0f1380cfe4e1a7fa8136bd7eedf53988bce72d",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-39.jpg",
+    "hash": "d9d253bc7ba270433cf35e6ad89dddf103e446d4ebb52f2fc695e958a9f4ac6c",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-40.jpg",
+    "hash": "2358b43f1354b709d7615cb5f58623398c3f9c0b8e0d7c8d765cd250b0d529fb",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-42.jpg",
+    "hash": "0ce2e1662c70661808c50df068e8508ae34b6005e7bec4323a5a41931f8532bb",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-43 (2).jpg",
+    "hash": "13c1094e87d469abce7b479dbf7a04a80a9a184087e8bfd282629a324ac2b499",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-45.jpg",
+    "hash": "56a3192d1ce93d6e8d0c8e2b166c66824cb7a28d622ebe127d55dfbcf4d352bb",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-46.jpg",
+    "hash": "330ed9e99404d3877b9c5fe1a61917f3abd7b13a72985a2e7179800300921ada",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-48.jpg",
+    "hash": "3e0d3bf4c5b4025cd2d292e399179bd91a5171ae94d191f81a63cc3c5aa25500",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-49.jpg",
+    "hash": "8a9bfda51e95c79908098d565516330b8f20b0630887306dd6c134f86b5dc5f4",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-50.jpg",
+    "hash": "eee2303bd04a56b111f6d1474197d75f9b64b0b0d9325eeceb7f1ba8cd538214",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-51.jpg",
+    "hash": "a6a31c398f0a573e9dcfec0234e62e51619ec877979d74fe68a2c33efa430140",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-54.jpg",
+    "hash": "e05ed1bbb98126c695343ec29bb7f6f9975805f5e7d2ab2b8f537fa57dbfb7b2",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-58.jpg",
+    "hash": "c0dba5828eec76dd2065e89ebdabc2f8cdb88fe484659067768808c65c1000f2",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-07-59.jpg",
+    "hash": "11d32e348a914a94aa188fcb4e52d345f9d9193d12db691d24c0ec2dca565126",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-01.jpg",
+    "hash": "3b0ec6d1aabd5a8436b7cc2f1b6ce599dd032489f6b3fa48372e75090931e72d",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-12.jpg",
+    "hash": "ba546c26a3a8e637cb751d96f593efaa8d0e17bbf65cf1f90d3ae253d17b42e6",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-13.jpg",
+    "hash": "6e8007efbab3a4e538cdac62e05a7335b7eccda25f9130afb2f6274533cfc5e1",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-15.jpg",
+    "hash": "2b1e9b761b1e25b703277c2f41cbc7120eb6bd0f2c334bc4d26156b8aa4f4272",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-16.jpg",
+    "hash": "f4b310bb201817f997449130948118f4c0055ec53fded4228cd541ef7c86173e",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-17.jpg",
+    "hash": "197bba5402c9654ea9d6fdc0165ff84b43d2d74bca37e9a269bcc4b482658279",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-18.jpg",
+    "hash": "9c1add1b317eca5ddfa77a8f2bbb01a77b07042cec2ba125bed5d672ab35b436",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-19.jpg",
+    "hash": "07b624d0298864d5082afa10c0328ddd369a6ea5e53dc0c12b8cb941a76b5e13",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-20.jpg",
+    "hash": "c6f03c8b115f97a84e86618907d52cdb6ef2a83ea55b1f1604d84872ac9bb947",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-23.jpg",
+    "hash": "68d70915c5a71d28b122ae2e3a5932633236cd7971459dfeca0d156b84fb0c8e",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-25.jpg",
+    "hash": "df06a5ac3dd08ea2d1a06f91d8e375732208f1cbc3b9750e8deadb7e9e0e5588",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-26.jpg",
+    "hash": "6085f5ea1589353a843853f6b5c990297ec0bca6ed40ba30aa89b77a09ab2d0b",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-27.jpg",
+    "hash": "4a42714cc06b7db6f1eda6f8d2ebd38eb1ad31886eb8dfac1ff72e58514e7d2f",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-29.jpg",
+    "hash": "3ad0bb4b0cf8ee15165d3a02e6dc3b5ac1d6bd741597a2c6b223fcdd320e632f",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "photo_2026-07-21_20-08-30.jpg",
+    "hash": "ae8364107d8f1e918f655dc01b956a00017433302fd9d2e6a0c27f43d32d1885",
+    "confidence": 0.2,
+    "confidencePercent": 20,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "brand was not confidently detected",
+      "product name was not confidently detected",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "unidentified_product",
+      "name": "Unidentified Product",
+      "brand": "Unknown",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "unidentified_product.jpg"
+    },
+    "ocrText": ""
+  },
+  {
+    "file": "shokubutsu.jpg",
+    "hash": "5f18b572f34c255a1d57ae0b9e1a0455048d5cc7e2db6cbe2eb0c616b7e1eccb",
+    "confidence": 0.4,
+    "confidencePercent": 40,
+    "reason": "Tesseract OCR was not found. Set TESSERACT_CMD or install Tesseract.",
+    "reasons": [
+      "OCR text was not available or was too short",
+      "product type was not confidently detected",
+      "category was not confidently detected"
+    ],
+    "suggestedProduct": {
+      "id": "shokubutsu",
+      "name": "Shokubutsu",
+      "brand": "Shokubutsu",
+      "detectedCategory": "Other",
+      "category": "Other",
+      "filename": "shokubutsu.jpg"
+    },
+    "ocrText": ""
+  }
+]
