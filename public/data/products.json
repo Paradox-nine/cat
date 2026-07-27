@@ -2,7 +2,7 @@
   {
     "id": "vaseline-lip-therapy",
     "name": "Vaseline Lip Therapy",
-    "image": "/uploads/vaselineliptherapy.jpg",
+    "image": "/uploads/VaselinelipTherapy.jpg",
     "price": "-",
     "currency": "Ks",
     "inStock": true,
@@ -14,7 +14,7 @@
   {
     "id": "vaseline-lip-balm",
     "name": "Vaseline Lip Balm",
-    "image": "/uploads/vaselinelipbalm.jpg",
+    "image": "/uploads/Vaselinelipbalm.jpg",
     "price": "-",
     "currency": "Ks",
     "inStock": true,
@@ -257,7 +257,7 @@
   {
     "id": "signal-cavity-fighter",
     "name": "Signal Cavity Fighter Toothpaste",
-    "image": "/uploads/signal.jpg",
+    "image": "/uploads/Signal.jpg",
     "price": "-",
     "currency": "Ks",
     "inStock": true,
@@ -269,7 +269,7 @@
   {
     "id": "glowand-body-lotion",
     "name": "Glow & Lovely Body Lotion",
-    "image": "/uploads/glowand.jpg",
+    "image": "/uploads/Glowand.jpg",
     "price": "-",
     "currency": "Ks",
     "inStock": true,
@@ -293,7 +293,7 @@
   {
     "id": "colgate-super-rakshak",
     "name": "Colgate Super Rakshak Tooth Powder",
-    "image": "/uploads/colgatesuper.jpg",
+    "image": "/uploads/Colgatesuper.jpg",
     "price": "-",
     "currency": "Ks",
     "inStock": true,
@@ -305,7 +305,7 @@
   {
     "id": "nescafe-gold",
     "name": "NESCAFÉ Gold Instant Coffee",
-    "image": "/uploads/nescafegold.jpg",
+    "image": "/uploads/Nescafegold.jpg",
     "price": "-",
     "currency": "Ks",
     "inStock": true,
@@ -317,7 +317,7 @@
   {
     "id": "truslen-coffee-plus-collagen",
     "name": "Truslen Coffee Plus Collagen",
-    "image": "/uploads/truslen.jpg",
+    "image": "/uploads/Truslen.jpg",
     "price": "-",
     "currency": "Ks",
     "inStock": true,
@@ -353,7 +353,7 @@
   {
     "id": "cosrx-calming-foam-cleanser",
     "name": "COSRX Calming Foam Cleanser",
-    "image": "/uploads/cosrx.jpg",
+    "image": "/uploads/COSRX.jpg",
     "price": "-",
     "currency": "Ks",
     "inStock": true,
@@ -425,7 +425,7 @@
   {
     "id": "fresh-up-gel-toothpaste",
     "name": "Fresh Up Gel Toothpaste",
-    "image": "/uploads/freshup.jpg",
+    "image": "/uploads/Freshup.jpg",
     "price": "-",
     "currency": "Ks",
     "inStock": true,
